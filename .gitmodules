@@ -1,0 +1,12 @@
+[submodule "01-div-ek"]
+	path = 01-div-ek
+	url = https://github.com/v-a-s-i-c-s-e-k/DolgozatWeb-01-div-ek.git
+[submodule "02-hatter"]
+	path = 02-hatter
+	url = https://github.com/v-a-s-i-c-s-e-k/DolgozatWeb-02-hatter.git
+[submodule "03-otoslotto"]
+	path = 03-otoslotto
+	url = https://github.com/v-a-s-i-c-s-e-k/DolgozatWeb-03-otoslotto.git
+[submodule "04-full-stack"]
+	path = 04-full-stack
+	url = https://github.com/v-a-s-i-c-s-e-k/DolgozatWeb-04-full-stack.git
